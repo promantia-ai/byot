@@ -237,3 +237,22 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+# Frappe Assistant Core Integration
+# ---------------------------------
+
+# Register tools with Frappe Assistant Core
+assistant_tools = [
+	"byot.assistant_tools.simple_greeting_tool.SimpleGreetingTool",
+	# Add more tools here as you create them
+]
+
+# Optional: Tool-specific configuration overrides
+assistant_tool_configs = {
+	"simple_greeting": {
+		"greeting_style": "friendly",  # Options: formal, friendly, casual
+		"include_time": True,
+		"max_name_length": 100,  # Override default of 50
+		"default_language": "en"
+	}
+}
+
